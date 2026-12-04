@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T06:08:46.896374Z",
-  "total_candidates": 604,
-  "new_races_found": 29,
+  "generated": "2026-12-04T14:20:39.207993Z",
+  "total_candidates": 573,
+  "new_races_found": 30,
   "races": [
     {
       "source": "AIMS",
@@ -9,27 +9,6 @@
       "location": "",
       "distance": "Marathon",
       "url": "webcal://aims-worldrunning.org/events.ics"
-    },
-    {
-      "source": "AIMS",
-      "name": "TCS New York City Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10100.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Marabana Marathon &amp; Half &amp; 10km",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/887.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Panama International Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/932.html"
     },
     {
       "source": "AIMS",
@@ -205,6 +184,34 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/849.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Marabana Marathon &amp; Half &amp; 10km",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/887.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "TCS New York City Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10100.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Panama International Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/932.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "22nd Warsaw Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10066.html"
     }
   ]
 }
