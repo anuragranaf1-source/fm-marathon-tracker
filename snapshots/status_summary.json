@@ -5,7 +5,7 @@
     "url": "https://www.baa.org/races/boston-marathon",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T14:59:57.435343+00:00"
+    "checked": "2026-12-06T15:00:05.942860+00:00"
   },
   {
     "name": "New York City Marathon",
@@ -13,7 +13,7 @@
     "url": "https://www.nyrr.org/media-center/press-release/2026_0819_tcsnycmprofield",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:02.589721+00:00"
+    "checked": "2026-12-06T15:00:10.798931+00:00"
   },
   {
     "name": "Chicago Marathon",
@@ -21,7 +21,7 @@
     "url": "https://www.chicagomarathon.com/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:04.733026+00:00"
+    "checked": "2026-12-06T15:00:12.901088+00:00"
   },
   {
     "name": "Marine Corps Marathon",
@@ -29,7 +29,7 @@
     "url": "https://www.marinemarathon.com",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:07.450641+00:00"
+    "checked": "2026-12-06T15:00:15.771964+00:00"
   },
   {
     "name": "Philadelphia Marathon",
@@ -37,7 +37,7 @@
     "url": "https://www.philadelphiamarathon.com",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:09.813930+00:00"
+    "checked": "2026-12-06T15:00:18.344362+00:00"
   },
   {
     "name": "Honolulu Marathon",
@@ -45,7 +45,7 @@
     "url": "https://www.honolulumarathon.org",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:00:12.144125+00:00"
+    "checked": "2026-12-06T15:00:21.137443+00:00"
   },
   {
     "name": "California International Marathon",
@@ -53,7 +53,7 @@
     "url": "https://runsra.org/california-international-marathon/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:15.954110+00:00"
+    "checked": "2026-12-06T15:00:24.669649+00:00"
   },
   {
     "name": "Toronto Waterfront Marathon",
@@ -61,7 +61,7 @@
     "url": "https://www.torontowaterfrontmarathon.com/race-expo/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:18.452818+00:00"
+    "checked": "2026-12-06T15:00:26.862691+00:00"
   },
   {
     "name": "Indianapolis Monumental Marathon",
@@ -69,7 +69,7 @@
     "url": "https://monumentalmarathon.com/participants/pricing/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:20.945254+00:00"
+    "checked": "2026-12-06T15:00:29.211390+00:00"
   },
   {
     "name": "San Francisco Marathon",
@@ -77,7 +77,7 @@
     "url": "https://register.thesfmarathon.com/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:24.496854+00:00"
+    "checked": "2026-12-06T15:00:32.193896+00:00"
   },
   {
     "name": "Detroit Free Press Marathon",
@@ -85,7 +85,7 @@
     "url": "https://detroitmarathon.enmotive.com/events/register/2026-detroit-free-press-marathon",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:27.187860+00:00"
+    "checked": "2026-12-06T15:00:34.961076+00:00"
   },
   {
     "name": "Comrades Marathon",
@@ -93,7 +93,7 @@
     "url": "https://comrades.com/race-info/historical-results",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:00:29.813081+00:00"
+    "checked": "2026-12-06T15:00:37.577706+00:00"
   },
   {
     "name": "Amsterdam Marathon",
@@ -101,7 +101,7 @@
     "url": "https://www.tcsamsterdammarathon.eu",
     "status": "OPEN",
     "method": "scrape",
-    "checked": "2026-12-05T15:00:33.726806+00:00"
+    "checked": "2026-12-06T15:00:41.379686+00:00"
   },
   {
     "name": "Melbourne Marathon",
@@ -109,7 +109,7 @@
     "url": "https://melbournemarathon.com.au",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:37.235921+00:00"
+    "checked": "2026-12-06T15:00:44.899628+00:00"
   },
   {
     "name": "Gold Coast Marathon",
@@ -117,7 +117,7 @@
     "url": "https://goldcoastmarathon.com.au",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:39.308602+00:00"
+    "checked": "2026-12-06T15:00:47.131513+00:00"
   },
   {
     "name": "Cape Town Marathon",
@@ -125,7 +125,7 @@
     "url": "https://capetownmarathon.com/international-charity-entry/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:44.399601+00:00"
+    "checked": "2026-12-06T15:00:51.119113+00:00"
   },
   {
     "name": "Two Oceans Marathon",
@@ -133,7 +133,7 @@
     "url": "https://www.twooceansmarathon.org.za",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:00:46.762227+00:00"
+    "checked": "2026-12-06T15:00:53.690483+00:00"
   },
   {
     "name": "LA Marathon",
@@ -141,7 +141,7 @@
     "url": "https://www.mccourtfoundation.org/event/los-angeles-marathon/register/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:00:49.199312+00:00"
+    "checked": "2026-12-06T15:00:55.986352+00:00"
   },
   {
     "name": "BMO Vancouver Marathon",
@@ -149,7 +149,7 @@
     "url": "https://bmovanmarathon.ca/register",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:00:51.528636+00:00"
+    "checked": "2026-12-06T15:00:58.341844+00:00"
   },
   {
     "name": "Sydney Marathon",
@@ -157,7 +157,7 @@
     "url": "https://www.tcssydneymarathon.com",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:55.150551+00:00"
+    "checked": "2026-12-06T15:01:02.387783+00:00"
   },
   {
     "name": "Auckland Marathon",
@@ -165,7 +165,7 @@
     "url": "https://aucklandmarathon.co.nz/transport-info/travel-and-accommodation/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:57.591810+00:00"
+    "checked": "2026-12-06T15:01:04.784200+00:00"
   },
   {
     "name": "Brisbane Marathon Festival",
@@ -173,7 +173,7 @@
     "url": "https://www.brisbanemarathon.com.au/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:00:59.689497+00:00"
+    "checked": "2026-12-06T15:01:06.928776+00:00"
   },
   {
     "name": "Perth City to Surf",
@@ -181,7 +181,7 @@
     "url": "https://raceroster.com/events/2027/138461/2027-chevron-city-to-surf-for-genu-perth",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:01:02.830322+00:00"
+    "checked": "2026-12-06T15:01:09.923924+00:00"
   },
   {
     "name": "Great Ocean Road Running Festival",
@@ -189,7 +189,7 @@
     "url": "https://tomatotiming.racetecresults.com",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:04.906787+00:00"
+    "checked": "2026-12-06T15:01:12.003025+00:00"
   },
   {
     "name": "Adelaide Marathon Festival",
@@ -197,7 +197,7 @@
     "url": "https://adelaidemarathon.com.au/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:01:07.993293+00:00"
+    "checked": "2026-12-06T15:01:15.009811+00:00"
   },
   {
     "name": "Queenstown Marathon",
@@ -205,7 +205,7 @@
     "url": "https://queenstown-marathon.co.nz/entry-info/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:01:10.302021+00:00"
+    "checked": "2026-12-06T15:01:17.323605+00:00"
   },
   {
     "name": "Chevron Houston Marathon",
@@ -213,7 +213,7 @@
     "url": "https://haku.ly/7d52dea603",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:12.972911+00:00"
+    "checked": "2026-12-06T15:01:19.808873+00:00"
   },
   {
     "name": "Walt Disney World Marathon",
@@ -221,7 +221,7 @@
     "url": "https://www.rundisney.com/events/disneyworld/disneyworld-marathon-weekend",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:01:17.213687+00:00"
+    "checked": "2026-12-06T15:01:24.863451+00:00"
   },
   {
     "name": "Austin Marathon",
@@ -229,7 +229,7 @@
     "url": "https://youraustinmarathon.com/registration/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:19.309970+00:00"
+    "checked": "2026-12-06T15:01:26.968268+00:00"
   },
   {
     "name": "Miami Marathon",
@@ -237,7 +237,7 @@
     "url": "https://my.lifetime.life/policy/race-entry.html",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:21.506699+00:00"
+    "checked": "2026-12-06T15:01:29.671238+00:00"
   },
   {
     "name": "Hobart Marathon Festival",
@@ -245,7 +245,7 @@
     "url": "https://www.hobartmarathon.com.au/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:23.599121+00:00"
+    "checked": "2026-12-06T15:01:31.935033+00:00"
   },
   {
     "name": "Twin Cities Marathon",
@@ -253,7 +253,7 @@
     "url": "https://www.tcmevents.org",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:01:25.842980+00:00"
+    "checked": "2026-12-06T15:01:34.188731+00:00"
   },
   {
     "name": "Hawke's Bay Marathon",
@@ -261,7 +261,7 @@
     "url": "https://in.njuko.com/2027-runaway-hawkes-bay-marathon-saturday-may-15",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:28.410964+00:00"
+    "checked": "2026-12-06T15:01:36.456905+00:00"
   },
   {
     "name": "Christchurch Marathon",
@@ -269,7 +269,7 @@
     "url": "https://www.christchurchmarathon.co.nz/pricing",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:31.183700+00:00"
+    "checked": "2026-12-06T15:01:38.946945+00:00"
   },
   {
     "name": "Rotorua Marathon",
@@ -277,7 +277,7 @@
     "url": "https://www.rotoruamarathon.co.nz/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:33.480086+00:00"
+    "checked": "2026-12-06T15:01:41.315185+00:00"
   },
   {
     "name": "Cairns Marathon Festival",
@@ -285,7 +285,7 @@
     "url": "https://cairnsmarathon.com.au",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:01:35.606264+00:00"
+    "checked": "2026-12-06T15:01:43.523914+00:00"
   },
   {
     "name": "St George Marathon",
@@ -293,7 +293,7 @@
     "url": "https://events.hakuapp.com/events/47fc1f7fac107df69384/registration_options",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:01:37.702801+00:00"
+    "checked": "2026-12-06T15:01:45.661458+00:00"
   },
   {
     "name": "Rio de Janeiro Marathon",
@@ -301,7 +301,7 @@
     "url": "https://www.metrorio.com.br/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:40.575536+00:00"
+    "checked": "2026-12-06T15:01:48.550469+00:00"
   },
   {
     "name": "BRICS Marathon League",
@@ -309,7 +309,7 @@
     "url": "https://kazan.run",
     "status": "UNKNOWN",
     "method": "scrape",
-    "checked": "2026-12-05T15:01:43.591244+00:00"
+    "checked": "2026-12-06T15:01:51.604926+00:00"
   },
   {
     "name": "Standard Chartered Nairobi Marathon",
@@ -317,7 +317,7 @@
     "url": "https://www.nairobimarathon.com",
     "status": "OPEN",
     "method": "scrape",
-    "checked": "2026-12-05T15:01:47.089876+00:00"
+    "checked": "2026-12-06T15:01:54.919347+00:00"
   },
   {
     "name": "Sao Paulo International Marathon",
@@ -325,7 +325,7 @@
     "url": "https://www.yescom.com.br/maratonasp/2026/ing/index.asp",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:51.117231+00:00"
+    "checked": "2026-12-06T15:01:58.919590+00:00"
   },
   {
     "name": "Columbus Marathon",
@@ -333,7 +333,7 @@
     "url": "https://www.columbusmarathon.com/parking",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:01:53.238283+00:00"
+    "checked": "2026-12-06T15:02:01.090472+00:00"
   },
   {
     "name": "Grandma's Marathon",
@@ -341,7 +341,7 @@
     "url": "https://grandmasmarathon.com/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:55.347842+00:00"
+    "checked": "2026-12-06T15:02:03.203685+00:00"
   },
   {
     "name": "Rock n Roll Las Vegas",
@@ -349,7 +349,7 @@
     "url": "https://www.runrocknroll.com/events/las-vegas/register",
     "status": "OPEN",
     "method": "scrape",
-    "checked": "2026-12-05T15:01:57.451774+00:00"
+    "checked": "2026-12-06T15:02:05.337216+00:00"
   },
   {
     "name": "Tamarack Ottawa Race Weekend",
@@ -357,7 +357,7 @@
     "url": "https://www.letsdothis.com/ca/o/176436/checkout/ticket?eventId=248331&occurrenceId=21111176096&login=skipped",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:01:59.519348+00:00"
+    "checked": "2026-12-06T15:02:07.414900+00:00"
   },
   {
     "name": "Mesa Marathon",
@@ -365,7 +365,7 @@
     "url": "https://mesamarathon.com/register",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:01.949928+00:00"
+    "checked": "2026-12-06T15:02:09.859586+00:00"
   },
   {
     "name": "Ballarat Marathon",
@@ -373,7 +373,7 @@
     "url": "https://raceroster.com/events/2027/138919/ballarat-marathon-2027",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:04.614785+00:00"
+    "checked": "2026-12-06T15:02:12.809186+00:00"
   },
   {
     "name": "Sunshine Coast Marathon",
@@ -381,7 +381,7 @@
     "url": "https://sunshinecoastmarathon.com.au/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:02:06.778143+00:00"
+    "checked": "2026-12-06T15:02:15.452985+00:00"
   },
   {
     "name": "Noosa Marathon",
@@ -389,7 +389,7 @@
     "url": "https://runawaynoosamarathon.com.au/travel-info/accommodation/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:09.216826+00:00"
+    "checked": "2026-12-06T15:02:17.925578+00:00"
   },
   {
     "name": "Great Ethiopian Run",
@@ -397,7 +397,7 @@
     "url": "https://www.ethiopianrun.org/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:02:14.236632+00:00"
+    "checked": "2026-12-06T15:02:23.130459+00:00"
   },
   {
     "name": "Big Five Marathon",
@@ -405,7 +405,7 @@
     "url": "https://big-five-marathon.com/registration",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:16.779351+00:00"
+    "checked": "2026-12-06T15:02:26.091517+00:00"
   },
   {
     "name": "Kilimanjaro International Marathon",
@@ -413,7 +413,7 @@
     "url": "https://www.kilimanjaromarathon.com/entries/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:19.928967+00:00"
+    "checked": "2026-12-06T15:02:29.213461+00:00"
   },
   {
     "name": "BMW Dallas Marathon",
@@ -421,7 +421,7 @@
     "url": "https://raceroster.com/events/2026/115310/2026-bmw-dallas-marathon",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:02:22.631374+00:00"
+    "checked": "2026-12-06T15:02:32.005484+00:00"
   },
   {
     "name": "Victoria Falls Marathon",
@@ -429,7 +429,7 @@
     "url": "https://vicfalls.topevents.co.za",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:02:26.207245+00:00"
+    "checked": "2026-12-06T15:02:35.367167+00:00"
   },
   {
     "name": "Banff Half Marathon",
@@ -437,7 +437,7 @@
     "url": "https://www.banffhalf.com/newsletter",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:28.884630+00:00"
+    "checked": "2026-12-06T15:02:37.476969+00:00"
   },
   {
     "name": "Pittsburgh Marathon",
@@ -445,7 +445,7 @@
     "url": "https://www.thepittsburghmarathon.com",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:30.985883+00:00"
+    "checked": "2026-12-06T15:02:39.604592+00:00"
   },
   {
     "name": "Eugene Marathon",
@@ -453,7 +453,7 @@
     "url": "https://www.eugenemarathon.com/marathon",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:33.110469+00:00"
+    "checked": "2026-12-06T15:02:41.734337+00:00"
   },
   {
     "name": "Berlin Marathon",
@@ -461,7 +461,7 @@
     "url": "https://www.bmw-berlin-marathon.com/en/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:02:36.299306+00:00"
+    "checked": "2026-12-06T15:02:44.831963+00:00"
   },
   {
     "name": "Tokyo Marathon",
@@ -469,7 +469,7 @@
     "url": "https://www.marathon.tokyo/en/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:02:38.609453+00:00"
+    "checked": "2026-12-06T15:02:47.129877+00:00"
   },
   {
     "name": "Paris Marathon",
@@ -477,7 +477,7 @@
     "url": "https://www.schneiderelectricparismarathon.com",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:40.749169+00:00"
+    "checked": "2026-12-06T15:02:49.393688+00:00"
   },
   {
     "name": "Valencia Marathon",
@@ -485,7 +485,7 @@
     "url": "https://www.valenciaciudaddelrunning.com/en/marathon/maraton/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:02:43.306774+00:00"
+    "checked": "2026-12-06T15:02:51.998013+00:00"
   },
   {
     "name": "London Marathon",
@@ -493,7 +493,7 @@
     "url": "https://www.tcslondonmarathon.com",
     "status": "OPEN",
     "method": "scrape",
-    "checked": "2026-12-05T15:02:45.918860+00:00"
+    "checked": "2026-12-06T15:02:54.443151+00:00"
   },
   {
     "name": "Dublin Marathon",
@@ -501,7 +501,7 @@
     "url": "https://irishlifedublinmarathon.ie/expo/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:02:48.291374+00:00"
+    "checked": "2026-12-06T15:02:56.760769+00:00"
   },
   {
     "name": "Seville Marathon",
@@ -509,7 +509,7 @@
     "url": "https://www.zurichmaratonsevilla.es/en/zms-registrations",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:50.970113+00:00"
+    "checked": "2026-12-06T15:02:59.473898+00:00"
   },
   {
     "name": "Rotterdam Marathon",
@@ -517,7 +517,7 @@
     "url": "https://nnmarathonrotterdam.nl/en/course/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:54.658555+00:00"
+    "checked": "2026-12-06T15:03:03.042563+00:00"
   },
   {
     "name": "Rome Marathon",
@@ -525,7 +525,7 @@
     "url": "https://www.runromethemarathon.com/en/home-2025-en-2/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:02:57.585330+00:00"
+    "checked": "2026-12-06T15:03:05.794737+00:00"
   },
   {
     "name": "Athens Marathon",
@@ -533,7 +533,7 @@
     "url": "https://www.athensauthenticmarathon.gr/en",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:03:00.549214+00:00"
+    "checked": "2026-12-06T15:03:08.607435+00:00"
   },
   {
     "name": "Copenhagen Marathon",
@@ -541,7 +541,7 @@
     "url": "https://copenhagenmarathon.dk/en/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:03:03.124950+00:00"
+    "checked": "2026-12-06T15:03:11.184233+00:00"
   },
   {
     "name": "Frankfurt Marathon",
@@ -549,7 +549,7 @@
     "url": "https://www.frankfurt-marathon.com/anmeldelink-2026/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:03:06.855856+00:00"
+    "checked": "2026-12-06T15:03:15.044697+00:00"
   },
   {
     "name": "Edinburgh Marathon Festival",
@@ -557,7 +557,7 @@
     "url": "https://www.edinburghmarathon.com/marathon",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:03:08.947111+00:00"
+    "checked": "2026-12-06T15:03:18.030181+00:00"
   },
   {
     "name": "Hamburg Marathon",
@@ -565,7 +565,7 @@
     "url": "https://haspa-marathon-hamburg.de/en/strecke/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:03:11.941293+00:00"
+    "checked": "2026-12-06T15:03:20.987600+00:00"
   },
   {
     "name": "Stockholm Marathon",
@@ -573,7 +573,7 @@
     "url": "https://stockholmmarathon.se/eng/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:03:14.229534+00:00"
+    "checked": "2026-12-06T15:03:23.425197+00:00"
   },
   {
     "name": "Midnight Sun Marathon",
@@ -581,7 +581,7 @@
     "url": "https://msm.no/en/registration/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:03:20.558007+00:00"
+    "checked": "2026-12-06T15:03:29.229309+00:00"
   },
   {
     "name": "Reykjavik Marathon",
@@ -589,7 +589,7 @@
     "url": "https://www.rmi.is/en/race-map",
     "status": "OPEN",
     "method": "scrape",
-    "checked": "2026-12-05T15:03:23.212660+00:00"
+    "checked": "2026-12-06T15:03:31.602510+00:00"
   },
   {
     "name": "Warsaw Marathon",
@@ -597,7 +597,7 @@
     "url": "https://maratonwarszawski.com/en/road-traffic-guide/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:03:26.786624+00:00"
+    "checked": "2026-12-06T15:03:34.952411+00:00"
   },
   {
     "name": "Barcelona Marathon",
@@ -605,7 +605,7 @@
     "url": "https://zurichmaratobarcelona.es/en/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:03:30.103008+00:00"
+    "checked": "2026-12-06T15:03:38.343351+00:00"
   },
   {
     "name": "Prague Marathon",
@@ -613,7 +613,7 @@
     "url": "https://register.runczech.com/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:03:32.897712+00:00"
+    "checked": "2026-12-06T15:03:41.149619+00:00"
   },
   {
     "name": "Marathon du Medoc",
@@ -621,7 +621,7 @@
     "url": "https://www.marathondumedoc.com/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:03:35.588710+00:00"
+    "checked": "2026-12-06T15:03:43.854107+00:00"
   },
   {
     "name": "Jungfrau Marathon",
@@ -629,7 +629,7 @@
     "url": "https://www.jungfrau-marathon.ch/en/elite.html",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:03:40.565784+00:00"
+    "checked": "2026-12-06T15:03:48.218397+00:00"
   },
   {
     "name": "Lisbon Marathon",
@@ -637,7 +637,7 @@
     "url": "https://maratonaclubedeportugal.com/en/prova/edp-lisbon-marathon-2026/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:03:43.375306+00:00"
+    "checked": "2026-12-06T15:03:51.001584+00:00"
   },
   {
     "name": "Venice Marathon",
@@ -645,7 +645,7 @@
     "url": "https://www.venicemarathon.it/en/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:03:46.051024+00:00"
+    "checked": "2026-12-06T15:03:53.492706+00:00"
   },
   {
     "name": "Porto Marathon",
@@ -653,7 +653,7 @@
     "url": "https://www.maratonadoporto.com/en/rules-2026/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:03:49.122741+00:00"
+    "checked": "2026-12-06T15:03:56.536702+00:00"
   },
   {
     "name": "Istanbul Marathon",
@@ -661,7 +661,7 @@
     "url": "https://event.spor.istanbul/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:03:51.284590+00:00"
+    "checked": "2026-12-06T15:03:58.757145+00:00"
   },
   {
     "name": "Ljubljana Marathon",
@@ -669,7 +669,7 @@
     "url": "https://ljubljanskimaraton.si/en/where-to-sleep",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:03:53.908944+00:00"
+    "checked": "2026-12-06T15:04:01.409248+00:00"
   },
   {
     "name": "Manchester Marathon",
@@ -677,7 +677,7 @@
     "url": "https://www.manchestermarathon.co.uk",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:03:56.153812+00:00"
+    "checked": "2026-12-06T15:04:03.476879+00:00"
   },
   {
     "name": "Milano Marathon",
@@ -685,7 +685,7 @@
     "url": "https://www.milanomarathon.it/en/marathon/register/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:04:01.613988+00:00"
+    "checked": "2026-12-06T15:04:12.373885+00:00"
   },
   {
     "name": "Brighton Half Marathon",
@@ -693,7 +693,7 @@
     "url": "https://brighton-half.eventize.co.uk/e/altra-brighton-half-marathon-2027-14352",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:04:04.321442+00:00"
+    "checked": "2026-12-06T15:04:15.747581+00:00"
   },
   {
     "name": "Zurich Rock n Roll Marathon",
@@ -701,7 +701,7 @@
     "url": "https://rocknrollmadridrun.com/contact/?lang=en",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:04:07.681179+00:00"
+    "checked": "2026-12-06T15:04:19.251941+00:00"
   },
   {
     "name": "Belfast City Marathon",
@@ -709,7 +709,7 @@
     "url": "https://belfastcitymarathon.com",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:04:10.234128+00:00"
+    "checked": "2026-12-06T15:04:21.914919+00:00"
   },
   {
     "name": "Riga Marathon",
@@ -717,7 +717,7 @@
     "url": "https://rimirigamarathon.com/en/registration/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:04:13.105269+00:00"
+    "checked": "2026-12-06T15:04:24.729039+00:00"
   },
   {
     "name": "Firenze Marathon",
@@ -725,7 +725,7 @@
     "url": "https://www.firenzemarathon.it/en/rankings/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:04:16.729614+00:00"
+    "checked": "2026-12-06T15:04:28.577446+00:00"
   },
   {
     "name": "Loch Ness Marathon",
@@ -733,7 +733,7 @@
     "url": "https://lochnessmarathon.com",
     "status": "OPEN",
     "method": "scrape",
-    "checked": "2026-12-05T15:04:19.253648+00:00"
+    "checked": "2026-12-06T15:04:31.366118+00:00"
   },
   {
     "name": "Budapest Marathon",
@@ -741,7 +741,7 @@
     "url": "https://marathon.runinbudapest.com/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:04:21.618433+00:00"
+    "checked": "2026-12-06T15:04:33.755999+00:00"
   },
   {
     "name": "Arc of Attrition",
@@ -749,7 +749,7 @@
     "url": "https://arcofattrition.utmb.world/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:04:24.561583+00:00"
+    "checked": "2026-12-06T15:04:36.659945+00:00"
   },
   {
     "name": "Ho Chi Minh City Marathon",
@@ -757,7 +757,7 @@
     "url": "https://hcmcmarathon.com/group-registration/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:04:28.664217+00:00"
+    "checked": "2026-12-06T15:04:41.042493+00:00"
   },
   {
     "name": "Penang Bridge International Marathon",
@@ -765,7 +765,7 @@
     "url": "https://system.penangmarathon.gov.my/register/2026",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:04:32.108613+00:00"
+    "checked": "2026-12-06T15:04:44.604453+00:00"
   },
   {
     "name": "Angkor Wat International Marathon",
@@ -773,7 +773,7 @@
     "url": "https://www.cambodia-events.org/events/7",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:04:54.307349+00:00"
+    "checked": "2026-12-06T15:05:06.819822+00:00"
   },
   {
     "name": "Beijing Marathon",
@@ -781,7 +781,7 @@
     "url": "https://en.beijing-marathon.com/registration-guidelines.html",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:04:57.094952+00:00"
+    "checked": "2026-12-06T15:05:09.480690+00:00"
   },
   {
     "name": "Mt Fuji International Marathon",
@@ -789,7 +789,7 @@
     "url": "https://en.mtfujimarathon.com/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:04:59.868966+00:00"
+    "checked": "2026-12-06T15:05:12.270812+00:00"
   },
   {
     "name": "Nagoya Women's Marathon",
@@ -797,7 +797,7 @@
     "url": "https://womens-marathon.nagoya/en/entry/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:05:01.960492+00:00"
+    "checked": "2026-12-06T15:05:14.495802+00:00"
   },
   {
     "name": "Meta Time Trials Thailand",
@@ -805,7 +805,7 @@
     "url": "https://www.asics.com/th/en-th/mk/meta-time-trials-thailand",
     "status": "UNKNOWN",
     "method": "scrape",
-    "checked": "2026-12-05T15:05:04.949000+00:00"
+    "checked": "2026-12-06T15:05:17.665992+00:00"
   },
   {
     "name": "JTBC Seoul Marathon",
@@ -813,7 +813,7 @@
     "url": "https://en.marathon.jtbc.com/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:05:08.172295+00:00"
+    "checked": "2026-12-06T15:05:21.191320+00:00"
   },
   {
     "name": "HOKA Chiang Mai Marathon",
@@ -821,7 +821,7 @@
     "url": "https://chiangmai.utmb.world/races-runners/runners/prize-money",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:05:11.155255+00:00"
+    "checked": "2026-12-06T15:05:24.046170+00:00"
   },
   {
     "name": "Buriram Marathon",
@@ -829,7 +829,7 @@
     "url": "https://burirammarathon.com/en/how-to-register/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:05:14.560116+00:00"
+    "checked": "2026-12-06T15:05:27.549630+00:00"
   },
   {
     "name": "Translantau by UTMB",
@@ -837,7 +837,7 @@
     "url": "https://translantau.utmb.world/races-runners/runners/registration",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:05:17.640217+00:00"
+    "checked": "2026-12-06T15:05:30.390422+00:00"
   },
   {
     "name": "Dubai Marathon",
@@ -845,7 +845,7 @@
     "url": "https://www.dubaimarathon.org/race-info/how-to-register/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:05:20.121185+00:00"
+    "checked": "2026-12-06T15:05:32.978042+00:00"
   },
   {
     "name": "ADNOC Abu Dhabi Marathon",
@@ -853,7 +853,7 @@
     "url": "https://www.adnocabudhabimarathon.com/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:05:42.694302+00:00"
+    "checked": "2026-12-06T15:05:37.453758+00:00"
   },
   {
     "name": "Ras Al Khaimah Half Marathon",
@@ -861,7 +861,7 @@
     "url": "https://rakhalfmarathon.com",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:05:45.168295+00:00"
+    "checked": "2026-12-06T15:05:39.902085+00:00"
   },
   {
     "name": "Burj2Burj Half Marathon",
@@ -869,7 +869,7 @@
     "url": "https://www.burj2burj.com/",
     "status": "CLOSED",
     "method": "scrape",
-    "checked": "2026-12-05T15:05:47.254808+00:00"
+    "checked": "2026-12-06T15:05:42.000841+00:00"
   },
   {
     "name": "Riyadh Marathon",
@@ -877,7 +877,7 @@
     "url": "https://riyadhmarathon.org",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:05:53.049947+00:00"
+    "checked": "2026-12-06T15:05:48.824468+00:00"
   },
   {
     "name": "Al Mouj Muscat Marathon",
@@ -885,7 +885,7 @@
     "url": "https://muscatmarathon.om/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:05:56.103597+00:00"
+    "checked": "2026-12-06T15:05:51.096870+00:00"
   },
   {
     "name": "Petra Desert Marathon",
@@ -893,7 +893,7 @@
     "url": "https://petra-desert-marathon.com/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:05:58.833086+00:00"
+    "checked": "2026-12-06T15:05:54.024184+00:00"
   },
   {
     "name": "Doha Marathon",
@@ -901,7 +901,7 @@
     "url": "https://dohamarathonooredoo.com/en/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:00.939002+00:00"
+    "checked": "2026-12-06T15:05:56.189329+00:00"
   },
   {
     "name": "Dead Sea Marathon",
@@ -909,7 +909,7 @@
     "url": "https://in.njuko.com/dead-sea-marathon-20271783345257669?currentPage=select-competition",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:06:03.405196+00:00"
+    "checked": "2026-12-06T15:05:58.351442+00:00"
   },
   {
     "name": "Plus500 City Half Marathon Dubai",
@@ -917,7 +917,7 @@
     "url": "https://icp.gov.ae/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:06:07.203983+00:00"
+    "checked": "2026-12-06T15:06:03.803795+00:00"
   },
   {
     "name": "Oman Desert Marathon",
@@ -925,7 +925,7 @@
     "url": "https://in.njuko.com/oman-desert-marathon-2026",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:09.360924+00:00"
+    "checked": "2026-12-06T15:06:05.999276+00:00"
   },
   {
     "name": "AlUla Trail Race",
@@ -933,7 +933,7 @@
     "url": "https://www.racearabia.sa/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:06:11.620275+00:00"
+    "checked": "2026-12-06T15:06:08.241744+00:00"
   },
   {
     "name": "Al Marmoom Ultramarathon",
@@ -941,7 +941,7 @@
     "url": "https://ultramarathon.ae/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:06:14.605614+00:00"
+    "checked": "2026-12-06T15:06:11.270721+00:00"
   },
   {
     "name": "Oman by UTMB",
@@ -949,7 +949,7 @@
     "url": "https://in.register-utmb.world/oman-by-utmb?currentPage=select-competition",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:16.768942+00:00"
+    "checked": "2026-12-06T15:06:13.921688+00:00"
   },
   {
     "name": "Ultra X Jordan",
@@ -957,7 +957,7 @@
     "url": "https://www.moi.gov.jo/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:06:24.429124+00:00"
+    "checked": "2026-12-06T15:06:19.725365+00:00"
   },
   {
     "name": "NBF Fujairah Run",
@@ -965,7 +965,7 @@
     "url": "https://fujairahrun.com/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:06:26.704142+00:00"
+    "checked": "2026-12-06T15:06:22.088144+00:00"
   },
   {
     "name": "Dubai Run Fitness Challenge",
@@ -973,7 +973,7 @@
     "url": "https://www.dubaifitnesschallenge.com/en/dubai-run",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:28.892826+00:00"
+    "checked": "2026-12-06T15:06:24.222125+00:00"
   },
   {
     "name": "Ladakh Marathon",
@@ -981,7 +981,7 @@
     "url": "https://ladakhmarathon.com/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:32.166158+00:00"
+    "checked": "2026-12-06T15:06:27.699538+00:00"
   },
   {
     "name": "NMDC Hyderabad Marathon",
@@ -989,7 +989,7 @@
     "url": "https://www.nmdchyderabadmarathon.com/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:34.922779+00:00"
+    "checked": "2026-12-06T15:06:30.423312+00:00"
   },
   {
     "name": "Delhi Half Marathon",
@@ -997,7 +997,7 @@
     "url": "https://vedantadelhihalfmarathon.procam.in/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:37.133136+00:00"
+    "checked": "2026-12-06T15:06:32.731075+00:00"
   },
   {
     "name": "Tata Mumbai Marathon",
@@ -1005,7 +1005,7 @@
     "url": "https://registrations.procam.in/portal/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:39.172033+00:00"
+    "checked": "2026-12-06T15:06:34.896141+00:00"
   },
   {
     "name": "TCS World 10K Bangalore",
@@ -1013,7 +1013,7 @@
     "url": "https://tcsworld10k.procam.in/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:41.486471+00:00"
+    "checked": "2026-12-06T15:06:37.376631+00:00"
   },
   {
     "name": "Wipro Bengaluru Marathon",
@@ -1021,7 +1021,7 @@
     "url": "https://www.bengalurumarathon.in/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:44.673435+00:00"
+    "checked": "2026-12-06T15:06:40.448871+00:00"
   },
   {
     "name": "Tata Steel Kolkata 25K",
@@ -1029,7 +1029,7 @@
     "url": "https://tatasteelworld25k.procam.in/race-categories/open-10k/information",
     "status": "OPEN",
     "method": "scrape",
-    "checked": "2026-12-05T15:06:46.854004+00:00"
+    "checked": "2026-12-06T15:06:42.766011+00:00"
   },
   {
     "name": "Mumbai Half Marathon",
@@ -1037,7 +1037,7 @@
     "url": "https://mumbaihalfmarathon.com",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:06:49.707200+00:00"
+    "checked": "2026-12-06T15:07:04.977455+00:00"
   },
   {
     "name": "Bajaj Pune Marathon",
@@ -1045,7 +1045,7 @@
     "url": "https://registrations.indiarunning.com/bajajpunemarathon2026-48091",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:52.401886+00:00"
+    "checked": "2026-12-06T15:07:07.856687+00:00"
   },
   {
     "name": "Goa River Marathon",
@@ -1053,7 +1053,7 @@
     "url": "https://www.skfgoarivermarathon.com",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:55.169419+00:00"
+    "checked": "2026-12-06T15:07:10.538942+00:00"
   },
   {
     "name": "Vizag Navy Marathon",
@@ -1061,7 +1061,7 @@
     "url": "https://www.vizagnavymarathon.run",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:06:58.584011+00:00"
+    "checked": "2026-12-06T15:07:14.012395+00:00"
   },
   {
     "name": "Pune International Marathon",
@@ -1069,7 +1069,7 @@
     "url": "https://www.marathonpune.com",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:07:01.064883+00:00"
+    "checked": "2026-12-06T15:07:16.570704+00:00"
   },
   {
     "name": "Ahmedabad Marathon",
@@ -1077,7 +1077,7 @@
     "url": "https://www.ahmedabadmarathon.com",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:07:03.169541+00:00"
+    "checked": "2026-12-06T15:07:18.689905+00:00"
   },
   {
     "name": "Bengaluru Midnight Marathon",
@@ -1085,7 +1085,7 @@
     "url": "https://www.midnightmarathon.in",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:07:06.986084+00:00"
+    "checked": "2026-12-06T15:07:22.911944+00:00"
   },
   {
     "name": "New Balance City Series India",
@@ -1093,7 +1093,7 @@
     "url": "https://nbcityseries.com/",
     "status": "UNKNOWN",
     "method": "scrape",
-    "checked": "2026-12-05T15:07:09.103395+00:00"
+    "checked": "2026-12-06T15:07:25.058127+00:00"
   },
   {
     "name": "Kochi Marathon",
@@ -1101,7 +1101,7 @@
     "url": "https://www.kochimarathon.in",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:07:12.121433+00:00"
+    "checked": "2026-12-06T15:07:28.051428+00:00"
   },
   {
     "name": "Auroville Marathon",
@@ -1109,7 +1109,7 @@
     "url": "https://www.aurovillemarathon.com/register/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:07:16.305350+00:00"
+    "checked": "2026-12-06T15:07:50.577457+00:00"
   },
   {
     "name": "Satara Hill Half Marathon",
@@ -1117,7 +1117,7 @@
     "url": "https://runsatara.com/registrations/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:07:18.394741+00:00"
+    "checked": "2026-12-06T15:07:52.675447+00:00"
   },
   {
     "name": "Hexaware Dream Runners Half Marathon",
@@ -1125,7 +1125,7 @@
     "url": "https://dreamrunners.in",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:07:20.771076+00:00"
+    "checked": "2026-12-06T15:07:55.057789+00:00"
   },
   {
     "name": "Kaveri Trail Marathon",
@@ -1133,7 +1133,7 @@
     "url": "https://kaveritrailmarathon.com",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:07:31.126895+00:00"
+    "checked": "2026-12-06T15:08:03.297555+00:00"
   },
   {
     "name": "Chennai Marathon",
@@ -1141,7 +1141,7 @@
     "url": "https://www.thechennaimarathon.com/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:07:34.393815+00:00"
+    "checked": "2026-12-06T15:08:25.405538+00:00"
   },
   {
     "name": "Surya Spiti Marathon",
@@ -1149,7 +1149,7 @@
     "url": "https://www.suryaspitimarathon.com",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:07:36.433429+00:00"
+    "checked": "2026-12-06T15:08:27.453198+00:00"
   },
   {
     "name": "Kashmir Marathon",
@@ -1157,7 +1157,7 @@
     "url": "https://kashmirmarathon.jk.gov.in/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:07:40.792286+00:00"
+    "checked": "2026-12-06T15:08:32.172619+00:00"
   },
   {
     "name": "Puri Coastal Marathon",
@@ -1165,7 +1165,7 @@
     "url": "https://www.puricoastalmarathon.in/register/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:07:43.862597+00:00"
+    "checked": "2026-12-06T15:08:35.231038+00:00"
   },
   {
     "name": "Nandi Hills Monsoon Run",
@@ -1173,7 +1173,7 @@
     "url": "https://dnmr.co.in/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:07:46.000823+00:00"
+    "checked": "2026-12-06T15:08:37.419674+00:00"
   },
   {
     "name": "Spice Coast Marathon Kochi",
@@ -1181,7 +1181,7 @@
     "url": "https://www.events.solesofcochin.org/scm2026/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:07:50.516698+00:00"
+    "checked": "2026-12-06T15:08:42.420188+00:00"
   },
   {
     "name": "Chennai Trail Ultra",
@@ -1189,7 +1189,7 @@
     "url": "https://chennaitrailclub.in/event-list/2026-2/chennai-trail-ultra-2026-ctu-26/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:07:54.499989+00:00"
+    "checked": "2026-12-06T15:08:46.168633+00:00"
   },
   {
     "name": "Kovalam Marathon",
@@ -1197,7 +1197,7 @@
     "url": "https://myraceindia.com",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:07:57.382178+00:00"
+    "checked": "2026-12-06T15:08:49.092356+00:00"
   },
   {
     "name": "Cognizant Delhi Marathon",
@@ -1205,7 +1205,7 @@
     "url": "https://www.newdelhimarathon.com/",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:08:00.219938+00:00"
+    "checked": "2026-12-06T15:08:51.895657+00:00"
   },
   {
     "name": "AU Jaipur Marathon",
@@ -1213,7 +1213,7 @@
     "url": "https://www.marathonjaipur.com/registration",
     "status": "OPEN",
     "method": "dates",
-    "checked": "2026-12-05T15:08:02.347435+00:00"
+    "checked": "2026-12-06T15:08:54.068086+00:00"
   },
   {
     "name": "Tawang Marathon",
@@ -1221,6 +1221,6 @@
     "url": "https://register.tawangmarathon.com/",
     "status": "CLOSED",
     "method": "dates",
-    "checked": "2026-12-05T15:08:05.907309+00:00"
+    "checked": "2026-12-06T15:08:57.675864+00:00"
   }
 ]
