@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T15:09:21.665800Z",
-  "total_candidates": 573,
-  "new_races_found": 30,
+  "generated": "2026-12-07T18:14:29.322807Z",
+  "total_candidates": 576,
+  "new_races_found": 31,
   "races": [
     {
       "source": "AIMS",
@@ -16,6 +16,13 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/911.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Dhaka Winter Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/20177.html"
     },
     {
       "source": "AIMS",
