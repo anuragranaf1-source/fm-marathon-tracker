@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T20:53:05.824003Z",
-  "total_candidates": 576,
+  "generated": "2026-12-15T00:17:53.282337Z",
+  "total_candidates": 574,
   "new_races_found": 30,
   "races": [
     {
@@ -54,6 +54,13 @@
     },
     {
       "source": "AIMS",
+      "name": "Moscow Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10189.html"
+    },
+    {
+      "source": "AIMS",
       "name": "Almaty Half Marathon",
       "location": "",
       "distance": "Marathon",
@@ -72,13 +79,6 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/730.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Moscow Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10189.html"
     },
     {
       "source": "AIMS",
@@ -110,6 +110,13 @@
     },
     {
       "source": "AIMS",
+      "name": "Buenos Aires International Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/872.html"
+    },
+    {
+      "source": "AIMS",
       "name": "Copenhagen Half Marathon",
       "location": "",
       "distance": "Marathon",
@@ -135,13 +142,6 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/10017.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Buenos Aires International Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/872.html"
     },
     {
       "source": "AIMS",
@@ -173,17 +173,17 @@
     },
     {
       "source": "AIMS",
-      "name": "TCS Amsterdam Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/851.html"
-    },
-    {
-      "source": "AIMS",
       "name": "TCS Toronto Waterfront Marathon",
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/849.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "TCS Amsterdam Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/851.html"
     },
     {
       "source": "AIMS",
