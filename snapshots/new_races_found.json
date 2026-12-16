@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-16T01:57:07.236660Z",
-  "total_candidates": 574,
-  "new_races_found": 31,
+  "generated": "2026-12-16T16:43:07.253257Z",
+  "total_candidates": 572,
+  "new_races_found": 30,
   "races": [
     {
       "source": "AIMS",
@@ -107,13 +107,6 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/798.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Shymkent Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/20178.html"
     },
     {
       "source": "AIMS",
