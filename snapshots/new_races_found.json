@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T07:46:10.853176Z",
+  "generated": "2026-12-22T12:13:56.366611Z",
   "total_candidates": 572,
-  "new_races_found": 30,
+  "new_races_found": 57,
   "races": [
     {
       "source": "AIMS",
@@ -16,6 +16,20 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/911.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Fukuoka Int\u2019l Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/922.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "San Jos\u00e9 CR 10K, Half &amp; Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/913.html"
     },
     {
       "source": "AIMS",
@@ -47,10 +61,38 @@
     },
     {
       "source": "AIMS",
+      "name": "Hanner Marathon Abertawe",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10119.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Marathon spirituel de F\u00e8s",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10449.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Runtalya Maratonu",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/1003.html"
+    },
+    {
+      "source": "AIMS",
       "name": "Generali Prague Half Marathon",
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/684.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Generali Berlin Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/694.html"
     },
     {
       "source": "AIMS",
@@ -82,10 +124,38 @@
     },
     {
       "source": "AIMS",
+      "name": "Toronto Marathon, Half Marathon, 10k, 5k",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/724.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Alliance Bank Borneo International Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10055.html"
+    },
+    {
+      "source": "AIMS",
       "name": "adidas Stockholm Marathon",
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/745.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Wroclaw Night Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10088.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "hella hamburg halbmarathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10150.html"
     },
     {
       "source": "AIMS",
@@ -96,6 +166,20 @@
     },
     {
       "source": "AIMS",
+      "name": "adidas Panama City Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10504.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "adidas Stockholm Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/808.html"
+    },
+    {
+      "source": "AIMS",
       "name": "Bj\u00f6rn Borg Helsinki Marathon",
       "location": "",
       "distance": "Marathon",
@@ -103,10 +187,24 @@
     },
     {
       "source": "AIMS",
+      "name": "42nd Wizz Air Budapest Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/802.html"
+    },
+    {
+      "source": "AIMS",
       "name": "Jungfrau-Marathon",
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/798.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Halbmarathon Alt\u00f6tting",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10219.html"
     },
     {
       "source": "AIMS",
@@ -138,6 +236,13 @@
     },
     {
       "source": "AIMS",
+      "name": "27th International WACHAUmarathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/812.html"
+    },
+    {
+      "source": "AIMS",
       "name": "49th Warsaw Marathon",
       "location": "",
       "distance": "Marathon",
@@ -149,6 +254,27 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/10083.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Generali K\u00f6ln Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/841.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "42nd SPAR Budapest Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/838.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Sparkasse 3-L\u00e4nder-Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/839.html"
     },
     {
       "source": "AIMS",
@@ -180,10 +306,52 @@
     },
     {
       "source": "AIMS",
+      "name": "Great Welsh Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10375.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "26th LOTTO Pozna\u0144 Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/847.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Valencia Half Marathon Trinidad Alfonso Wizz Air",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/854.html"
+    },
+    {
+      "source": "AIMS",
       "name": "TCS Amsterdam Marathon",
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/851.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Marathon des Alpes-Maritimes Nice-Cannes",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/878.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Radisson Hotels Larnaka Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10195.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "10th \u201cOlympic Day\u201d Marathon Thessaloniki Greece",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10406.html"
     },
     {
       "source": "AIMS",
@@ -205,6 +373,27 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/932.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "RunBangla Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10316.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "Marathon de La Rochelle Serge Vigot",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/901.html"
+    },
+    {
+      "source": "AIMS",
+      "name": "35th Egyptian Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/640.html"
     },
     {
       "source": "AIMS",
