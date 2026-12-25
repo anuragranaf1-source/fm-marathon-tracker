@@ -1,273 +1,262 @@
 {
-  "generated": "2026-12-25T06:02:58.563947Z",
+  "generated": "2026-12-25T06:25:10.679034Z",
   "total_candidates": 572,
-  "new_races_found": 38,
+  "new_races_found": 13,
   "races": [
-    {
-      "source": "AIMS",
-      "name": "webcal://aims-worldrunning.org/events.ics",
-      "location": "",
-      "distance": "Marathon",
-      "url": "webcal://aims-worldrunning.org/events.ics"
-    },
-    {
-      "source": "AIMS",
-      "name": "Angkor Wat International Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/911.html"
-    },
     {
       "source": "AIMS",
       "name": "Osaka Marathon",
       "location": "",
       "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/874.html"
+      "url": "https://www.aims-worldrunning.org/races/874.html",
+      "country": "Japan",
+      "category": "Asia Pacific"
     },
     {
       "source": "AIMS",
       "name": "EDP Lisbon Half Marathon",
       "location": "",
       "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/680.html"
+      "url": "https://www.aims-worldrunning.org/races/680.html",
+      "country": "",
+      "category": ""
     },
     {
       "source": "AIMS",
       "name": "Tainan Half Marathon",
       "location": "",
       "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10240.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "21st Warsaw Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10066.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Generali Prague Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/684.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Generali Berlin Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/694.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Moscow Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10189.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Almaty Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10328.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Kazan Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10152.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Prague International Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/730.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "adidas Stockholm Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/745.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Kuching Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10465.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "adidas Panama City Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10504.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "adidas Stockholm Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/808.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Bj\u00f6rn Borg Helsinki Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10198.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "42nd Wizz Air Budapest Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/802.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Jungfrau-Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/798.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Buenos Aires International Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/872.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Copenhagen Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/803.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Hyundai Porto Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/810.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Generali Berlin-Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/822.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "27th International WACHAUmarathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/812.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "49th Warsaw Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10017.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "PBG Satara Hill Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10083.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "42nd SPAR Budapest Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/838.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Bank of America Chicago Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/1143.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Hyundai Lisbon Half Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10452.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "NLB Ljubljana Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/861.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "TCS Toronto Waterfront Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/849.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "26th LOTTO Pozna\u0144 Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/847.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "TCS Amsterdam Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/851.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Marabana Marathon &amp; Half &amp; 10km",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/887.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "TCS New York City Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10100.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "Panama International Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/932.html"
-    },
-    {
-      "source": "AIMS",
-      "name": "35th Egyptian Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/640.html"
+      "url": "https://www.aims-worldrunning.org/races/10240.html",
+      "country": "Chinese Taipei",
+      "category": "Asia Pacific"
     },
     {
       "source": "AIMS",
       "name": "22nd Warsaw Half Marathon",
       "location": "",
       "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10066.html"
+      "url": "https://www.aims-worldrunning.org/races/10066.html",
+      "country": "",
+      "category": ""
+    },
+    {
+      "source": "AIMS",
+      "name": "Generali Prague Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/684.html",
+      "country": "Czechia",
+      "category": "Europe"
+    },
+    {
+      "source": "AIMS",
+      "name": "Moscow Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10189.html",
+      "country": "",
+      "category": ""
+    },
+    {
+      "source": "AIMS",
+      "name": "Almaty Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10328.html",
+      "country": "Kazakhstan",
+      "category": "Asia Pacific"
+    },
+    {
+      "source": "AIMS",
+      "name": "Kazan Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10152.html",
+      "country": "",
+      "category": ""
+    },
+    {
+      "source": "AIMS",
+      "name": "Kuching Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10465.html",
+      "country": "Malaysia",
+      "category": "Asia Pacific"
+    },
+    {
+      "source": "AIMS",
+      "name": "Bj\u00f6rn Borg Helsinki Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10198.html",
+      "country": "Finland",
+      "category": "Europe"
+    },
+    {
+      "source": "AIMS",
+      "name": "Copenhagen Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/803.html",
+      "country": "Denmark",
+      "category": "Europe"
+    },
+    {
+      "source": "AIMS",
+      "name": "Hyundai Porto Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/810.html",
+      "country": "",
+      "category": ""
+    },
+    {
+      "source": "AIMS",
+      "name": "Marabana Marathon & Half & 10km",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/887.html",
+      "country": "Cuba",
+      "category": "Americas"
+    }
+  ],
+  "possible_duplicates": [
+    {
+      "source": "AIMS",
+      "name": "Valencia Trinidad Alfonso Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/891.html",
+      "similar_to": "Valencia Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "SKF Goa River Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10125.html",
+      "similar_to": "Goa River Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Aspen-Klippa Penang Bridge International Marathon 2025",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/905.html",
+      "similar_to": "Penang Bridge International Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Doha Marathon by Ooredoo",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10491.html",
+      "similar_to": "Doha Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Chevron Houston Marathon, Aramco Houston Half Marathon and We Are Houston 5K",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10078.html",
+      "similar_to": "Chevron Houston Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Buriram Marathon Presented by Chang Mineral",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10224.html",
+      "similar_to": "Buriram Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Muscat Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10194.html",
+      "similar_to": "Al Mouj Muscat Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Kilimanjaro Marathon, Half Marathon & Fun Run",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/656.html",
+      "similar_to": "Kilimanjaro International Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Cognizant New Delhi Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10167.html",
+      "similar_to": "Cognizant Delhi Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Zurich Rock \u2019n\u2019 Roll Running Series Madrid",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/714.html",
+      "similar_to": "Zurich Rock n Roll Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Phoenix Energy Belfast City Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/1113.html",
+      "similar_to": "Belfast City Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "NMDC Hyderabad Marathon powered by IDFC FIRST Bank",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10253.html",
+      "similar_to": "NMDC Hyderabad Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Hyundai Lisbon Half Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10452.html",
+      "similar_to": "EDP Lisbon Half Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "EVA Air Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10256.html",
+      "similar_to": "Boston Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Adani Ahmedabad Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/10317.html",
+      "similar_to": "Ahmedabad Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Barfoot & Thompson Runaway Auckland Marathon presented by ASICS",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/857.html",
+      "similar_to": "Auckland Marathon"
+    },
+    {
+      "source": "AIMS",
+      "name": "Panama International Marathon",
+      "location": "",
+      "distance": "Marathon",
+      "url": "https://www.aims-worldrunning.org/races/932.html",
+      "similar_to": "Panama City Marathon"
     }
   ]
 }
