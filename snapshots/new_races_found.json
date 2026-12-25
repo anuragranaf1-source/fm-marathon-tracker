@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T06:25:10.679034Z",
+  "generated": "2026-12-25T06:31:15.127971Z",
   "total_candidates": 572,
   "new_races_found": 13,
   "races": [
@@ -18,8 +18,8 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/680.html",
-      "country": "",
-      "category": ""
+      "country": "Portugal",
+      "category": "Europe"
     },
     {
       "source": "AIMS",
@@ -36,8 +36,8 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/10066.html",
-      "country": "",
-      "category": ""
+      "country": "Poland",
+      "category": "Europe"
     },
     {
       "source": "AIMS",
@@ -54,8 +54,8 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/10189.html",
-      "country": "",
-      "category": ""
+      "country": "Russia",
+      "category": "Europe"
     },
     {
       "source": "AIMS",
@@ -72,8 +72,8 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/10152.html",
-      "country": "",
-      "category": ""
+      "country": "Russia",
+      "category": "Europe"
     },
     {
       "source": "AIMS",
@@ -108,8 +108,8 @@
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/810.html",
-      "country": "",
-      "category": ""
+      "country": "Portugal",
+      "category": "Europe"
     },
     {
       "source": "AIMS",
@@ -124,131 +124,11 @@
   "possible_duplicates": [
     {
       "source": "AIMS",
-      "name": "Valencia Trinidad Alfonso Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/891.html",
-      "similar_to": "Valencia Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "SKF Goa River Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10125.html",
-      "similar_to": "Goa River Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "Aspen-Klippa Penang Bridge International Marathon 2025",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/905.html",
-      "similar_to": "Penang Bridge International Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "Doha Marathon by Ooredoo",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10491.html",
-      "similar_to": "Doha Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "Chevron Houston Marathon, Aramco Houston Half Marathon and We Are Houston 5K",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10078.html",
-      "similar_to": "Chevron Houston Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "Buriram Marathon Presented by Chang Mineral",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10224.html",
-      "similar_to": "Buriram Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "Muscat Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10194.html",
-      "similar_to": "Al Mouj Muscat Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "Kilimanjaro Marathon, Half Marathon & Fun Run",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/656.html",
-      "similar_to": "Kilimanjaro International Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "Cognizant New Delhi Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10167.html",
-      "similar_to": "Cognizant Delhi Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "Zurich Rock \u2019n\u2019 Roll Running Series Madrid",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/714.html",
-      "similar_to": "Zurich Rock n Roll Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "Phoenix Energy Belfast City Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/1113.html",
-      "similar_to": "Belfast City Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "NMDC Hyderabad Marathon powered by IDFC FIRST Bank",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10253.html",
-      "similar_to": "NMDC Hyderabad Marathon"
-    },
-    {
-      "source": "AIMS",
       "name": "Hyundai Lisbon Half Marathon",
       "location": "",
       "distance": "Marathon",
       "url": "https://www.aims-worldrunning.org/races/10452.html",
       "similar_to": "EDP Lisbon Half Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "EVA Air Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10256.html",
-      "similar_to": "Boston Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "Adani Ahmedabad Marathon",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/10317.html",
-      "similar_to": "Ahmedabad Marathon"
-    },
-    {
-      "source": "AIMS",
-      "name": "Barfoot & Thompson Runaway Auckland Marathon presented by ASICS",
-      "location": "",
-      "distance": "Marathon",
-      "url": "https://www.aims-worldrunning.org/races/857.html",
-      "similar_to": "Auckland Marathon"
     },
     {
       "source": "AIMS",
