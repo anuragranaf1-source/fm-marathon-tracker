@@ -100,7 +100,9 @@ function EntryBadge({ type }) {
       fontSize: 11, fontWeight: 600, whiteSpace: "nowrap",
       display: "inline-block", marginLeft: 6,
     }}>
-      {isLottery ? "Ballot/Lottery" : "Open Entry"}
+      {isLottery ? "Ballot/Lottery"
+        : /qualif/i.test(type) ? (/open/i.test(type) ? "Open + Qualifier" : "Qualifier")
+        : "Open Entry"}
     </span>
   );
 }
@@ -253,8 +255,8 @@ export default function MarathonRegistrationAlerts() {
           Marathon Registration Alerts
         </h1>
         <p style={{ color: "#555", fontSize: 15, maxWidth: 560, margin: "0 auto 10px", lineHeight: 1.6 }}>
-          We monitor {counts.total || "160+"} race organiser pages daily. Get an email
-          the moment entries open — before spots sell out.
+          We track {counts.total || "160+"} races and check official race websites every day. Get an email
+          the moment entries open, before spots sell out.
         </p>
         {lastRun && (
           <p style={{ color: "#9ca3af", fontSize: 12, margin: 0 }}>
